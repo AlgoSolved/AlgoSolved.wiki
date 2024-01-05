@@ -18,6 +18,14 @@
 - url 에는 오로지 소문자만을 사용합니다.
   - ex) `/problem-PROVIDER` (x) `/problem-provider` (o)
 
+## Response 설계규칙
+반환값에는 반드시 `code`, `message` 를 포함시키며, 상황에 따라 `data` 를 포함합니다
+```
+code: status code 또는 스펙에 따른 코드입니다.
+message: code 에 대한 자세한 설명을 작성합니다. 예를 들어, code 가 422 일 경우 왜 처리가 안되었는지 설명합니다.
+data?: 클라이언트에게 전달할 데이터입니다. API 요청 성공 또는 실패에 따라 존재하고 반드시 포함되어야하는 필드가 아닙니다.
+```
+
 ## API 문서
 TODO (swagger 연동 예정)
 
