@@ -1,0 +1,28 @@
+# API 문서
+
+**Restful API 원칙에 얽매이지 않습니다**
+- 리소스(명사) 중심 URI 설계와 HTTP 메서드 사용이 개발 요구사항에 맞지 않을 때가 많습니다.
+- HATEOAS를 적용하기 어렵고 적용했을 때 이점도 작습니다.
+
+## API 설계규칙
+- 엔드포인트 Url 은 `/api/<API Version>/<Resource>` 로 시작합니다.
+  - ex) `/api/v1/solutions/...`
+- kebab case 를 사용합니다.
+  - ex) `/problem_provider` (x) `/problem-provider` (o)
+- 단위 별로 / 를 사용합니다.
+  - ex) `/api\v1\solutions` (x) `/api/v1/solutions` (o)
+- 마지막에 / 를 붙이지 않습니다.
+  - ex) `/api\v1\solutions/` (x) `/api/v1/solutions` (o)
+- HTTP 메서드를 사용해 CRUD 를 표현합니다.
+   - ex) `POST /problem-provider/1/delete` (x) `DELETE /problem-provider/1` (o)
+- url 에는 오로지 소문자만을 사용합니다.
+  - ex) `/problem-PROVIDER` (x) `/problem-provider` (o)
+
+## API 문서
+TODO (swagger 연동 예정)
+
+
+
+## Reference
+- https://wonit.tistory.com/454
+- https://medium.com/tech-pentasecurity/restful-api-%EB%84%A4%EC%9D%B4%EB%B0%8D-7c81bdb9da63
