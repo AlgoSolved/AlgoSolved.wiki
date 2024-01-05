@@ -27,10 +27,12 @@ data?: 클라이언트에게 전달할 데이터입니다. API 요청 성공 또
 ```
 
 ## API 문서
-TODO (swagger 연동 예정)
+- 수동으로 문서작업하는 것을 지양하고 swagger 를 통해 API 문서 작성을 자동화하는 것을 지향합니다.
+- `/api/swagger-ui.html` 에 접속하여 swagger 를 통해 확인합니다
 
 
 
 ## Reference
 - https://wonit.tistory.com/454
 - https://medium.com/tech-pentasecurity/restful-api-%EB%84%A4%EC%9D%B4%EB%B0%8D-7c81bdb9da63
+- https://hogwart-scholars.tistory.com/entry/Spring-Boot-SpringDoc%EA%B3%BC-Swagger%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-API-%EB%AC%B8%EC%84%9C%ED%99%94-%EC%9E%90%EB%8F%99%ED%99%94%ED%95%98%EA%B8%B0
